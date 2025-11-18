@@ -1,9 +1,14 @@
-import './App.css';
+import { InitProvider } from './providers/initProvider';
 import { RouterProvider } from './providers/routerProvider';
+import { StoreProvider } from './providers/storeProvider';
 
 function App() {
 	return (
-		<RouterProvider />
+		<StoreProvider>
+			<InitProvider>
+				<RouterProvider />
+			</InitProvider>
+		</StoreProvider>
 	)
 }
 
