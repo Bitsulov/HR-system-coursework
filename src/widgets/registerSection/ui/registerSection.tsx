@@ -5,6 +5,9 @@ import { formSubmitHandler } from "../model/formSubmitHandler";
 import { useNavigate } from "react-router-dom";
 import { useState } from "react";
 import { inputHandler } from "shared/lib/inputHandler";
+import { selectHandler } from "../model/selectHandler";
+import { useDispatch } from "react-redux";
+import type { RoleType } from "entities/user";
 
 interface RegisterSectionPropsType {
 	setForm: React.Dispatch<React.SetStateAction<FormType>>;
@@ -12,17 +15,19 @@ interface RegisterSectionPropsType {
 
 export const RegisterSection = ({ setForm, ...props }: RegisterSectionPropsType) => {
 	const navigate = useNavigate();
+	const dispatch = useDispatch();
 
 	const [loginValue, setLoginValue] = useState("");
 	const [passwordValue, setPasswordValue] = useState("");
 	const [passwordAgainValue, setPasswordAgainValue] = useState("");
+	const [selectRole, setSelectRole] = useState<RoleType>("кандидат");
 	const [isError, setIsError] = useState(false);
 
 	return (
 		<section className={c.login}>
 			<div className="container">
 				<form
-					onSubmit={e => formSubmitHandler(e, navigate, setIsError, passwordValue, passwordAgainValue)}
+					onSubmit={e => formSubmitHandler(e, navigate, dispatch, setIsError, passwordValue, passwordAgainValue, loginValue, selectRole)}
 					className={c.login_wrapper}
 					{...props}
 				>
@@ -33,7 +38,7 @@ export const RegisterSection = ({ setForm, ...props }: RegisterSectionPropsType)
 					<div className={c.input_wrapper}>
 						<input
 							type="text"
-							placeholder="Логин"
+							placeholder="Имя"
 							className={c.input}
 							value={loginValue}
 							onChange={e => inputHandler(e, setLoginValue)}
@@ -64,11 +69,11 @@ export const RegisterSection = ({ setForm, ...props }: RegisterSectionPropsType)
 					</div>
 					<div className={c.select_wrapper}>
 						<label className={c.select_label} htmlFor="role">Выберите роль:</label>
-						<select className={c.select} id="role" name="role">
-							<option value="" disabled selected>Выберите роль</option>
-							<option value="recruiter">Рекрутер</option>
-							<option value="mentor">Наставник</option>
-							<option value="employee">Сотрудник</option>
+						<select value={selectRole} onChange={e => selectHandler(e, setSelectRole)} className={c.select} id="role" name="role">
+							<option value="" disabled>Выберите роль</option>
+							<option value="рекрутер">Рекрутер</option>
+							<option value="наставник">Наставник</option>
+							<option value="кандидат">Сотрудник</option>
 						</select>
 					</div>
 					<div className={c.options}>

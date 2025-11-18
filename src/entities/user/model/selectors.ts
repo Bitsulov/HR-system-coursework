@@ -8,6 +8,9 @@ export const selectUserInfo = createSelector([selectUser], user => {
         name: user.name,
         surname: user.surname,
 		secondName: user.secondName,
+		password: user.password,
+		position: user.position,
+		text: user.text,
 		role: user.role
     };
 });

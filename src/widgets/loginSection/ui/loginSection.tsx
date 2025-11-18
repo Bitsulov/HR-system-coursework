@@ -5,6 +5,7 @@ import { formSubmitHandler } from "../model/formSubmitHandler";
 import { useNavigate } from "react-router-dom";
 import { useState } from "react";
 import { inputHandler } from "shared/lib/inputHandler";
+import { useDispatch } from "react-redux";
 
 interface LoginSectionPropsType {
 	setForm: React.Dispatch<React.SetStateAction<FormType>>
@@ -12,6 +13,7 @@ interface LoginSectionPropsType {
 
 export const LoginSection = ({ setForm, ...props }: LoginSectionPropsType) => {
 	const navigate = useNavigate();
+	const dispatch = useDispatch();
 
 	const [loginValue, setLoginValue] = useState<string>("");
 	const [passwordValue, setPasswordValue] = useState<string>("");
@@ -19,7 +21,7 @@ export const LoginSection = ({ setForm, ...props }: LoginSectionPropsType) => {
 	return (
 		<section className={c.login}>
 			<div className="container">
-				<form onSubmit={e => formSubmitHandler(e, navigate)} className={c.login_wrapper} {...props}>
+				<form onSubmit={e => formSubmitHandler(e, navigate, dispatch, loginValue, passwordValue)} className={c.login_wrapper} {...props}>
 					<h2 className={c.login_title}>Вход в систему</h2>
 					<p className={c.login_subtitle}>
 						Авторизуйтесь, чтобы продолжить
@@ -29,7 +31,7 @@ export const LoginSection = ({ setForm, ...props }: LoginSectionPropsType) => {
 							type="text"
 							onChange={e => inputHandler(e, setLoginValue)}
 							value={loginValue}
-							placeholder="Логин"
+							placeholder="Имя"
 							className={c.input}
 							required
 						></input>

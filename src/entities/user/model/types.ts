@@ -1,9 +1,12 @@
-type roleType = "кандидат" | "наставник" | "рекрутер";
+export type RoleType = "кандидат" | "наставник" | "рекрутер";
 
 export interface UserType {
 	id: number;
 	name: string;
+	password: string,
 	secondName: string;
 	surname: string;
-	role: roleType
+	position: string;
+	text: string;
+	role: RoleType
 }

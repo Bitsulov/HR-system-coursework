@@ -1,7 +1,9 @@
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import c from "./header.module.scss";
 import logo from "shared/icons/logo.png";
 import type { UserType } from "entities/user";
+import { leaveHandler } from "../model/leaveHandler";
+import { useDispatch } from "react-redux";
 
 interface HeaderPropsType {
 	user: UserType;
@@ -13,8 +15,15 @@ export const Header = ({ user, ...props }: HeaderPropsType) => {
 		name: user?.name || "Войти",
 		secondName: user?.secondName || "Загрузка...",
 		surname: user?.surname || "Загрузка...",
+		password: user.password,
+		position: user.position,
+		text: user.text,
 		role: user.role
 	};
+
+	const navigate = useNavigate();
+	const dispatch = useDispatch();
+	const authentificated = user.name !== "";
 
 	return (
 		<header className={c.header} {...props}>
@@ -27,13 +36,14 @@ export const Header = ({ user, ...props }: HeaderPropsType) => {
 					</div>
 				</Link>
 				<nav className={c.nav} aria-label="Главная навигация">
-					<a href="/" className={c.link}>Главная</a>
+					<Link to="/" className={c.link}>Главная</Link>
 					<a href="#" className={c.link}>Вакансии</a>
 					<a href="#" className={c.link}>Кандидаты</a>
 					<a href="#" className={c.link}>Подопечные</a>
 				</nav>
 				<div className={c.actions}>
-					<Link to="/profile" className={c.action}>{userResult.name}</Link>
+					<Link to={!authentificated ? "/" : "/profile"} className={c.action}>{userResult.name}</Link>
+					{authentificated && <button onClick={e => leaveHandler(e, navigate, dispatch)} className={c.action}>Выйти</button>}
 				</div>
 			</div>
 		</header>

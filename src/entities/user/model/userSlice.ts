@@ -5,6 +5,9 @@ const initialState = {
     name: "",
     surname: "",
     secondName: "",
+	password: "",
+	position: "",
+	text: "",
 	role: ""
 };
 
@@ -13,11 +16,13 @@ const userSlice = createSlice({
     initialState,
     reducers: {
         setUserInfo(state, action) {
-            state.id = action.payload.id;
-            state.name = action.payload.name;
-            state.surname = action.payload.surname;
-			state.secondName = action.payload.secondName;
-			state.role = action.payload.role
+            if (action.payload.id !== undefined) state.id = action.payload.id;
+			if (action.payload.name !== undefined) state.name = action.payload.name;
+			if (action.payload.surname !== undefined) state.surname = action.payload.surname;
+			if (action.payload.password !== undefined) state.password = action.payload.password;
+			if (action.payload.secondName !== undefined) state.secondName = action.payload.secondName;
+			if (action.payload.text !== undefined) state.text = action.payload.text;
+			if (action.payload.role !== undefined) state.role = action.payload.role;
         }
     }
 });
