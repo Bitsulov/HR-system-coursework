@@ -1,8 +1,21 @@
 import { Link } from "react-router-dom";
 import c from "./header.module.scss";
 import logo from "shared/icons/logo.png";
+import type { UserType } from "entities/user";
 
-export const Header = ({ ...props }) => {
+interface HeaderPropsType {
+	user: UserType;
+}
+
+export const Header = ({ user, ...props }: HeaderPropsType) => {
+	const userResult: UserType = {
+		id: user.id,
+		name: user?.name || "Войти",
+		secondName: user?.secondName || "Загрузка...",
+		surname: user?.surname || "Загрузка...",
+		role: user.role
+	};
+
 	return (
 		<header className={c.header} {...props}>
 			<div className={c.header_inner}>
@@ -14,13 +27,13 @@ export const Header = ({ ...props }) => {
 					</div>
 				</Link>
 				<nav className={c.nav} aria-label="Главная навигация">
-					<a href="#" className={c.link}>Главная</a>
+					<a href="/" className={c.link}>Главная</a>
 					<a href="#" className={c.link}>Вакансии</a>
 					<a href="#" className={c.link}>Кандидаты</a>
 					<a href="#" className={c.link}>Подопечные</a>
 				</nav>
 				<div className={c.actions}>
-					<button className={c.action}>Помощь</button>
+					<Link to="/profile" className={c.action}>{userResult.name}</Link>
 				</div>
 			</div>
 		</header>

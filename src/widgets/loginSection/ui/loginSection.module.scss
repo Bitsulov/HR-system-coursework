@@ -1,0 +1,124 @@
+.login {
+	display: flex;
+	width: 100%;
+	padding-top: 100px;
+
+	.login_wrapper {
+		width: 380px;
+		background: #ffffff;
+		padding: 20px 35px;
+		border-radius: 18px;
+		box-shadow: 0 8px 22px rgba(0,0,0,0.12);
+		animation: fadeIn 0.4s ease;
+		margin: 0 auto;
+
+		.login_title {
+			text-align: center;
+			margin: 0 0 10px;
+			font-size: 26px;
+			font-weight: 600;
+		}
+
+		.login_subtitle {
+			text-align: center;
+			font-size: 14px;
+			color: #6c7280;
+			margin-bottom: 30px;
+		}
+
+		.input_wrapper {
+			margin-bottom: 20px;
+
+			.input {
+				width: 100%;
+				height: 46px;
+				border: 1px solid #d4d7dd;
+				border-radius: 10px;
+				font-size: 15px;
+				padding: 0 14px;
+				outline: none;
+				transition: 0.15s;
+
+				&:focus {
+					border-color: #4a75f2;
+					box-shadow: 0 0 0 3px rgba(74, 117, 242, 0.2);
+				}
+			}
+		}
+
+		.options {
+			display: flex;
+			justify-content: space-between;
+			align-items: center;
+			margin-bottom: 25px;
+			font-size: 14px;
+
+			.option_label {
+				margin-left: 10px;
+				display: flex;
+				align-items: center;
+				gap: 10px;
+				cursor: pointer;
+				user-select: none;
+
+				.option {
+					width: 20px;
+					height: 20px;
+					border: 1px solid #d4d7dd;
+					border-radius: 10px;
+					font-size: 15px;
+					padding: 0 14px;
+					outline: none;
+					transition: 0.15s;
+					cursor: pointer;
+
+					&:focus {
+						border-color: #4a75f2;
+						box-shadow: 0 0 0 3px rgba(74, 117, 242, 0.2);
+					}
+				}
+			}
+		}
+
+		.btn {
+			width: 100%;
+			height: 46px;
+			border: none;
+			background: #4a75f2;
+			color: white;
+			font-size: 16px;
+			border-radius: 12px;
+			cursor: pointer;
+			transition: 0.15s;
+			font-weight: 500;
+			text-align: center;
+
+			&:hover {
+				background: #375acc;
+			}
+
+			&:active {
+				transform: scale(0.98);
+			}
+		}
+
+		.link {
+			display: block;
+			margin-top: 15px;
+			text-align: center;
+			color: #4a75f2;
+			text-decoration: none;
+			font-size: 14px;
+			background-color: transparent;
+			border: 0;
+			width: 100%;
+			text-align: center;
+			cursor: pointer;
+		}
+	}
+}
+
+@keyframes fadeIn {
+	from { opacity: 0; transform: translateY(10px); }
+	to   { opacity: 1; transform: translateY(0); }
+}
