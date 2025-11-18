@@ -6,8 +6,9 @@ export function createUser({
 	password,
 	secondName = "Отчество",
 	surname = "Фамилия",
+	position = "",
 	text = "",
 	role = "кандидат"
 }: UserType) {
-	return {id, name, password, secondName, surname, text, role}
+	return {id, name, password, secondName, surname, position, text, role}
 }

@@ -42,7 +42,7 @@ export const Header = ({ user, ...props }: HeaderPropsType) => {
 					<a href="#" className={c.link}>Подопечные</a>
 				</nav>
 				<div className={c.actions}>
-					<Link to={!authentificated ? "/" : "/profile"} className={c.action}>{userResult.name}</Link>
+					<Link to={!authentificated ? "/" : `/profile/${userResult.id}`} className={c.action}>{userResult.name}</Link>
 					{authentificated && <button onClick={e => leaveHandler(e, navigate, dispatch)} className={c.action}>Выйти</button>}
 				</div>
 			</div>
