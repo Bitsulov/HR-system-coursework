@@ -1,0 +1,15 @@
+.candidates {
+	margin-top: 20px;
+}
+
+.title {
+	justify-self: center;
+	color: #4a75f2;
+}
+
+.candidates_list {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+	gap: 20px;
+	padding: 20px;
+}

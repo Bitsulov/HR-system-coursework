@@ -1,0 +1,69 @@
+.vacancy {
+	padding-top: 200px;
+
+	.black_color {
+		color: black;
+		font-weight: 400;
+	}
+
+	.black {
+		background-color: black;
+	}
+
+	& > div {
+		position: relative;
+	}
+
+	.title {
+		font-size: 32px;
+		margin-bottom: 20px;
+		color: #4f46e5;
+	}
+
+	.position {
+		font-size: 20px;
+		color: #555;
+		margin-bottom: 20px;
+	}
+
+	.description {
+		font-size: 16px;
+		line-height: 1.6;
+		color: #444;
+	}
+
+	.buttons {
+		width: 100%;
+		display: flex;
+		margin-top: 20px;
+
+		.btn_back, .btn_apply {
+			font-family: "Rubik", sans-serif;
+			font-size: 14px;
+			text-decoration: none;
+			padding: 12px 25px;
+			background-color: #007bff;
+			color: #fff;
+			border-radius: 5px;
+			transition: background-color 0.3s;
+			border: 0;
+			cursor: pointer;
+		}
+
+		.btn_back:hover, .btn_apply:hover {
+			background-color: #0056b3;
+		}
+
+		.btn_apply.black {
+			background-color: black;
+		}
+
+		.btn_apply.black:hover {
+			background-color: black;
+		}
+
+		.btn_apply {
+			margin-left: auto;
+		}
+	}
+}

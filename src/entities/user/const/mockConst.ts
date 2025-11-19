@@ -287,3 +287,115 @@ export const wardsMock = [
 		role: "кандидат"
 	})
 ];
+
+export const candidatesMock = [
+		createUser({
+			id: 1,
+			name: "Алёна",
+			secondName: "Михайловна",
+			surname: "Соловьёва",
+			password: "alenaHR1!",
+			position: "Junior HR-специалист",
+			text: "Проходит обучение по подбору персонала и помогает в первичном отборе резюме.",
+			role: "кандидат"
+		}),
+
+		createUser({
+			id: 2,
+			name: "Вадим",
+			secondName: "Петрович",
+			surname: "Корниенко",
+			password: "vadimHR22!",
+			position: "Ассистент рекрутера",
+			text: "Участвует в обзвоне кандидатов и назначении собеседований.",
+			role: "кандидат"
+		}),
+
+		createUser({
+			id: 3,
+			name: "Татьяна",
+			secondName: "Сергеевна",
+			surname: "Белова",
+			password: "tanyaHR33!",
+			position: "Кадровый помощник",
+			text: "Изучает процессы кадрового делопроизводства и помогает с подготовкой документов.",
+			role: "кандидат"
+		}),
+
+		createUser({
+			id: 4,
+			name: "Роман",
+			secondName: "Андреевич",
+			surname: "Стариков",
+			password: "romanHR44!",
+			position: "HR аналитик (стажёр)",
+			text: "Собирает данные по вакансиям и оценивает эффективность воронки найма.",
+			role: "кандидат"
+		}),
+
+		createUser({
+			id: 5,
+			name: "Ирина",
+			secondName: "Ильинична",
+			surname: "Парфёнова",
+			password: "irinaHR55!",
+			position: "Специалист по адаптации (стажёр)",
+			text: "Помогает новичкам проходить онбординг, собирает обратную связь.",
+			role: "кандидат"
+		}),
+
+		createUser({
+			id: 6,
+			name: "Даниил",
+			secondName: "Григорьевич",
+			surname: "Козырев",
+			password: "danikHR66!",
+			position: "Помощник HR-менеджера",
+			text: "Ведёт базу кандидатов и помогает координировать внутренние процессы.",
+			role: "кандидат"
+		}),
+
+		createUser({
+			id: 7,
+			name: "София",
+			secondName: "Викторовна",
+			surname: "Агапова",
+			password: "sofiaHR77!",
+			position: "Исследователь HR-процессов",
+			text: "Изучает корпоративную культуру и помогает HR в подготовке отчётов.",
+			role: "кандидат"
+		}),
+
+		createUser({
+			id: 8,
+			name: "Михаил",
+			secondName: "Олегович",
+			surname: "Гущин",
+			password: "mishaHR88!",
+			position: "Junior Talent Sourcer",
+			text: "Учится поиску специалистов в профессиональных сетях и базах резюме.",
+			role: "кандидат"
+		}),
+
+		createUser({
+			id: 9,
+			name: "Вероника",
+			secondName: "Павловна",
+			surname: "Шаповал",
+			password: "veronikaHR99!",
+			position: "Стажёр отдела внутренних коммуникаций",
+			text: "Помогает HR в подготовке рассылок, новостей и внутренних объявлений.",
+			role: "кандидат"
+		}),
+
+		createUser({
+			id: 10,
+			name: "Степан",
+			secondName: "Евгеньевич",
+			surname: "Грачёв",
+			password: "stepanHR110!",
+			position: "HR-координатор (стажёр)",
+			text: "Поддерживает организацию собеседований и помогает с администрированием HR-систем.",
+			role: "кандидат"
+		})
+];

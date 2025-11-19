@@ -37,9 +37,18 @@ export const Header = ({ user, ...props }: HeaderPropsType) => {
 				</Link>
 				<nav className={c.nav} aria-label="Главная навигация">
 					<Link to="/" className={c.link}>Главная</Link>
-					<a href="#" className={c.link}>Вакансии</a>
-					<a href="#" className={c.link}>Кандидаты</a>
-					<a href="#" className={c.link}>Подопечные</a>
+					{userResult.role !== "наставник" && authentificated &&
+						<Link to="/vacancies" className={c.link}>Вакансии</Link>
+					}
+					{userResult.role === "кандидат" && authentificated &&
+						<Link to="/mentors" className={c.link}>Наставники</Link>
+					}
+					{userResult.role === "наставник" && authentificated &&
+						<Link to="/wards" className={c.link}>Подопечные</Link>
+					}
+					{userResult.role === "рекрутер" && authentificated &&
+						<Link to="/candidates" className={c.link}>Кандидаты</Link>
+					}
 				</nav>
 				<div className={c.actions}>
 					<Link to={!authentificated ? "/" : `/profile/${userResult.id}`} className={c.action}>{userResult.name}</Link>

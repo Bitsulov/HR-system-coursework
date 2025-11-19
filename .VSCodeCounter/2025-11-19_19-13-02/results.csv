@@ -1,0 +1,97 @@
+"filename", "language", "JSON", "JSON with Comments", "HTML", "TypeScript JSX", "TypeScript", "SCSS", "Markdown", "comment", "blank", "total"
+"e:\code\coursework\README.md", "Markdown", 0, 0, 0, 0, 0, 0, 60, 0, 14, 74
+"e:\code\coursework\eslint.config.ts", "TypeScript", 0, 0, 0, 0, 22, 0, 0, 0, 2, 24
+"e:\code\coursework\index.html", "HTML", 0, 0, 14, 0, 0, 0, 0, 0, 1, 15
+"e:\code\coursework\package.json", "JSON", 34, 0, 0, 0, 0, 0, 0, 0, 1, 35
+"e:\code\coursework\src\app\App.tsx", "TypeScript JSX", 0, 0, 0, 13, 0, 0, 0, 0, 3, 16
+"e:\code\coursework\src\app\providers\initProvider.tsx", "TypeScript JSX", 0, 0, 0, 14, 0, 0, 0, 0, 5, 19
+"e:\code\coursework\src\app\providers\routerProvider.tsx", "TypeScript JSX", 0, 0, 0, 21, 0, 0, 0, 0, 3, 24
+"e:\code\coursework\src\app\providers\storeProvider.tsx", "TypeScript JSX", 0, 0, 0, 9, 0, 0, 0, 0, 3, 12
+"e:\code\coursework\src\app\store\index.ts", "TypeScript", 0, 0, 0, 0, 6, 0, 0, 0, 3, 9
+"e:\code\coursework\src\app\store\rootReducer.ts", "TypeScript", 0, 0, 0, 0, 5, 0, 0, 0, 2, 7
+"e:\code\coursework\src\entities\user\const\mockConst.ts", "TypeScript", 0, 0, 0, 0, 378, 0, 0, 0, 24, 402
+"e:\code\coursework\src\entities\user\index.ts", "TypeScript", 0, 0, 0, 0, 4, 0, 0, 0, 1, 5
+"e:\code\coursework\src\entities\user\model\createUser.ts", "TypeScript", 0, 0, 0, 0, 13, 0, 0, 0, 2, 15
+"e:\code\coursework\src\entities\user\model\selectors.ts", "TypeScript", 0, 0, 0, 0, 15, 0, 0, 0, 2, 17
+"e:\code\coursework\src\entities\user\model\types.ts", "TypeScript", 0, 0, 0, 0, 11, 0, 0, 0, 2, 13
+"e:\code\coursework\src\entities\user\model\userSlice.ts", "TypeScript", 0, 0, 0, 0, 28, 0, 0, 0, 5, 33
+"e:\code\coursework\src\entities\vacancy\const\mockConst.ts", "TypeScript", 0, 0, 0, 0, 73, 0, 0, 0, 2, 75
+"e:\code\coursework\src\entities\vacancy\index.ts", "TypeScript", 0, 0, 0, 0, 3, 0, 0, 0, 0, 3
+"e:\code\coursework\src\entities\vacancy\model\createVacancy.ts", "TypeScript", 0, 0, 0, 0, 8, 0, 0, 0, 1, 9
+"e:\code\coursework\src\entities\vacancy\model\types.ts", "TypeScript", 0, 0, 0, 0, 6, 0, 0, 0, 1, 7
+"e:\code\coursework\src\features\candidateItem\index.ts", "TypeScript", 0, 0, 0, 0, 1, 0, 0, 0, 1, 2
+"e:\code\coursework\src\features\candidateItem\ui\candidateItem.module.scss", "SCSS", 0, 0, 0, 0, 0, 46, 0, 0, 8, 54
+"e:\code\coursework\src\features\candidateItem\ui\candidateItem.tsx", "TypeScript JSX", 0, 0, 0, 16, 0, 0, 0, 0, 3, 19
+"e:\code\coursework\src\features\mentorItem\index.ts", "TypeScript", 0, 0, 0, 0, 1, 0, 0, 0, 1, 2
+"e:\code\coursework\src\features\mentorItem\model\chooseMentorHandler.ts", "TypeScript", 0, 0, 0, 0, 4, 0, 0, 0, 2, 6
+"e:\code\coursework\src\features\mentorItem\ui\mentorItem.module.scss", "SCSS", 0, 0, 0, 0, 0, 46, 0, 0, 8, 54
+"e:\code\coursework\src\features\mentorItem\ui\mentorItem.tsx", "TypeScript JSX", 0, 0, 0, 23, 0, 0, 0, 0, 3, 26
+"e:\code\coursework\src\features\vacancyItem\index.ts", "TypeScript", 0, 0, 0, 0, 1, 0, 0, 0, 1, 2
+"e:\code\coursework\src\features\vacancyItem\ui\vacancyItem.module.scss", "SCSS", 0, 0, 0, 0, 0, 50, 0, 0, 7, 57
+"e:\code\coursework\src\features\vacancyItem\ui\vacancyItem.tsx", "TypeScript JSX", 0, 0, 0, 18, 0, 0, 0, 0, 3, 21
+"e:\code\coursework\src\features\wardItem\index.ts", "TypeScript", 0, 0, 0, 0, 1, 0, 0, 0, 1, 2
+"e:\code\coursework\src\features\wardItem\ui\wardItem.module.scss", "SCSS", 0, 0, 0, 0, 0, 46, 0, 0, 8, 54
+"e:\code\coursework\src\features\wardItem\ui\wardItem.tsx", "TypeScript JSX", 0, 0, 0, 16, 0, 0, 0, 0, 3, 19
+"e:\code\coursework\src\index.scss", "SCSS", 0, 0, 0, 0, 0, 14, 0, 0, 3, 17
+"e:\code\coursework\src\main.tsx", "TypeScript JSX", 0, 0, 0, 9, 0, 0, 0, 0, 2, 11
+"e:\code\coursework\src\pages\auth\config\formConfig.tsx", "TypeScript JSX", 0, 0, 0, 11, 0, 0, 0, 0, 3, 14
+"e:\code\coursework\src\pages\auth\index.ts", "TypeScript", 0, 0, 0, 0, 1, 0, 0, 0, 1, 2
+"e:\code\coursework\src\pages\auth\ui\auth.tsx", "TypeScript JSX", 0, 0, 0, 13, 0, 0, 0, 0, 3, 16
+"e:\code\coursework\src\pages\candidates\index.ts", "TypeScript", 0, 0, 0, 0, 1, 0, 0, 0, 1, 2
+"e:\code\coursework\src\pages\candidates\ui\candidates.tsx", "TypeScript JSX", 0, 0, 0, 10, 0, 0, 0, 0, 2, 12
+"e:\code\coursework\src\pages\mentors\index.ts", "TypeScript", 0, 0, 0, 0, 1, 0, 0, 0, 1, 2
+"e:\code\coursework\src\pages\mentors\ui\mentors.tsx", "TypeScript JSX", 0, 0, 0, 12, 0, 0, 0, 0, 3, 15
+"e:\code\coursework\src\pages\profile\index.ts", "TypeScript", 0, 0, 0, 0, 1, 0, 0, 0, 1, 2
+"e:\code\coursework\src\pages\profile\ui\profile.module.scss", "SCSS", 0, 0, 0, 0, 0, 0, 0, 0, 1, 1
+"e:\code\coursework\src\pages\profile\ui\profile.tsx", "TypeScript JSX", 0, 0, 0, 25, 0, 0, 0, 0, 5, 30
+"e:\code\coursework\src\pages\vacancies\index.ts", "TypeScript", 0, 0, 0, 0, 1, 0, 0, 0, 1, 2
+"e:\code\coursework\src\pages\vacancies\ui\vacancies.tsx", "TypeScript JSX", 0, 0, 0, 28, 0, 0, 0, 0, 5, 33
+"e:\code\coursework\src\pages\wards\index.ts", "TypeScript", 0, 0, 0, 0, 1, 0, 0, 0, 1, 2
+"e:\code\coursework\src\pages\wards\ui\wards.tsx", "TypeScript JSX", 0, 0, 0, 10, 0, 0, 0, 0, 2, 12
+"e:\code\coursework\src\shared\config\rolesConfig.ts", "TypeScript", 0, 0, 0, 0, 5, 0, 0, 0, 1, 6
+"e:\code\coursework\src\shared\lib\inputHandler.ts", "TypeScript", 0, 0, 0, 0, 6, 0, 0, 0, 1, 7
+"e:\code\coursework\src\shared\lib\types.ts", "TypeScript", 0, 0, 0, 0, 1, 0, 0, 0, 1, 2
+"e:\code\coursework\src\widgets\candidatesSection\index.ts", "TypeScript", 0, 0, 0, 0, 1, 0, 0, 0, 1, 2
+"e:\code\coursework\src\widgets\candidatesSection\ui\candidatesSection.module.scss", "SCSS", 0, 0, 0, 0, 0, 13, 0, 0, 3, 16
+"e:\code\coursework\src\widgets\candidatesSection\ui\candidatesSection.tsx", "TypeScript JSX", 0, 0, 0, 23, 0, 0, 0, 0, 3, 26
+"e:\code\coursework\src\widgets\footer\index.ts", "TypeScript", 0, 0, 0, 0, 1, 0, 0, 0, 1, 2
+"e:\code\coursework\src\widgets\footer\ui\footer.module.scss", "SCSS", 0, 0, 0, 0, 0, 29, 0, 0, 5, 34
+"e:\code\coursework\src\widgets\footer\ui\footer.tsx", "TypeScript JSX", 0, 0, 0, 15, 0, 0, 0, 0, 2, 17
+"e:\code\coursework\src\widgets\header\index.ts", "TypeScript", 0, 0, 0, 0, 1, 0, 0, 0, 1, 2
+"e:\code\coursework\src\widgets\header\model\leaveHandler.ts", "TypeScript", 0, 0, 0, 0, 7, 0, 0, 0, 2, 9
+"e:\code\coursework\src\widgets\header\ui\header.module.scss", "SCSS", 0, 0, 0, 0, 0, 80, 0, 0, 12, 92
+"e:\code\coursework\src\widgets\header\ui\header.tsx", "TypeScript JSX", 0, 0, 0, 56, 0, 0, 0, 0, 5, 61
+"e:\code\coursework\src\widgets\layout\index.ts", "TypeScript", 0, 0, 0, 0, 1, 0, 0, 0, 1, 2
+"e:\code\coursework\src\widgets\layout\ui\layout.module.scss", "SCSS", 0, 0, 0, 0, 0, 8, 0, 0, 2, 10
+"e:\code\coursework\src\widgets\layout\ui\layout.tsx", "TypeScript JSX", 0, 0, 0, 21, 0, 0, 0, 0, 4, 25
+"e:\code\coursework\src\widgets\loginSection\index.ts", "TypeScript", 0, 0, 0, 0, 1, 0, 0, 0, 1, 2
+"e:\code\coursework\src\widgets\loginSection\model\formSubmitHandler.ts", "TypeScript", 0, 0, 0, 0, 9, 0, 0, 0, 3, 12
+"e:\code\coursework\src\widgets\loginSection\model\loginBtnHandler.ts", "TypeScript", 0, 0, 0, 0, 4, 0, 0, 0, 2, 6
+"e:\code\coursework\src\widgets\loginSection\ui\loginSection.module.scss", "SCSS", 0, 0, 0, 0, 0, 110, 0, 0, 16, 126
+"e:\code\coursework\src\widgets\loginSection\ui\loginSection.tsx", "TypeScript JSX", 0, 0, 0, 56, 0, 0, 0, 0, 5, 61
+"e:\code\coursework\src\widgets\mentorsSection\index.ts", "TypeScript", 0, 0, 0, 0, 1, 0, 0, 0, 1, 2
+"e:\code\coursework\src\widgets\mentorsSection\ui\mentorsSection.module.scss", "SCSS", 0, 0, 0, 0, 0, 13, 0, 0, 2, 15
+"e:\code\coursework\src\widgets\mentorsSection\ui\mentorsSection.tsx", "TypeScript JSX", 0, 0, 0, 34, 0, 0, 0, 0, 3, 37
+"e:\code\coursework\src\widgets\profileSection\index.ts", "TypeScript", 0, 0, 0, 0, 1, 0, 0, 0, 1, 2
+"e:\code\coursework\src\widgets\profileSection\model\profileFormSubmitHandler.ts", "TypeScript", 0, 0, 0, 0, 21, 0, 0, 0, 2, 23
+"e:\code\coursework\src\widgets\profileSection\ui\profileSection.module.scss", "SCSS", 0, 0, 0, 0, 0, 63, 0, 0, 11, 74
+"e:\code\coursework\src\widgets\profileSection\ui\profileSection.tsx", "TypeScript JSX", 0, 0, 0, 85, 0, 0, 0, 0, 6, 91
+"e:\code\coursework\src\widgets\registerSection\index.ts", "TypeScript", 0, 0, 0, 0, 1, 0, 0, 0, 1, 2
+"e:\code\coursework\src\widgets\registerSection\model\formSubmitHandler.ts", "TypeScript", 0, 0, 0, 0, 23, 0, 0, 0, 3, 26
+"e:\code\coursework\src\widgets\registerSection\model\formValidation.ts", "TypeScript", 0, 0, 0, 0, 6, 0, 0, 0, 1, 7
+"e:\code\coursework\src\widgets\registerSection\model\registerBtnHandler.ts", "TypeScript", 0, 0, 0, 0, 4, 0, 0, 0, 3, 7
+"e:\code\coursework\src\widgets\registerSection\model\selectHandler.ts", "TypeScript", 0, 0, 0, 0, 8, 0, 0, 0, 2, 10
+"e:\code\coursework\src\widgets\registerSection\ui\registerSection.module.scss", "SCSS", 0, 0, 0, 0, 0, 144, 0, 0, 22, 166
+"e:\code\coursework\src\widgets\registerSection\ui\registerSection.tsx", "TypeScript JSX", 0, 0, 0, 87, 0, 0, 0, 0, 5, 92
+"e:\code\coursework\src\widgets\vacanciesSection\index.ts", "TypeScript", 0, 0, 0, 0, 1, 0, 0, 0, 1, 2
+"e:\code\coursework\src\widgets\vacanciesSection\model\createVacancyHandler.ts", "TypeScript", 0, 0, 0, 0, 5, 0, 0, 0, 2, 7
+"e:\code\coursework\src\widgets\vacanciesSection\ui\vacanciesSection.module.scss", "SCSS", 0, 0, 0, 0, 0, 67, 0, 0, 10, 77
+"e:\code\coursework\src\widgets\vacanciesSection\ui\vacanciesSection.tsx", "TypeScript JSX", 0, 0, 0, 43, 0, 0, 0, 0, 3, 46
+"e:\code\coursework\src\widgets\wardsSection\index.ts", "TypeScript", 0, 0, 0, 0, 1, 0, 0, 0, 1, 2
+"e:\code\coursework\src\widgets\wardsSection\ui\wardsSection.module.scss", "SCSS", 0, 0, 0, 0, 0, 13, 0, 0, 3, 16
+"e:\code\coursework\src\widgets\wardsSection\ui\wardsSection.tsx", "TypeScript JSX", 0, 0, 0, 23, 0, 0, 0, 0, 3, 26
+"e:\code\coursework\tsconfig.app.json", "JSON", 35, 0, 0, 0, 0, 0, 0, 3, 4, 42
+"e:\code\coursework\tsconfig.json", "JSON with Comments", 0, 7, 0, 0, 0, 0, 0, 0, 1, 8
+"e:\code\coursework\tsconfig.node.json", "JSON", 22, 0, 0, 0, 0, 0, 0, 2, 3, 27
+"e:\code\coursework\vite.config.ts", "TypeScript", 0, 0, 0, 0, 18, 0, 0, 1, 2, 21
+"Total", "-", 91, 7, 14, 691, 713, 742, 60, 6, 329, 2653
