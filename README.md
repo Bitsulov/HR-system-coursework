@@ -1,73 +1,82 @@
-# React + TypeScript + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Информационная система — Клиентская часть (Frontend)
 
-Currently, two official plugins are available:
+Информационная система подбора, найма и сопровождения трудовых ресурсов представляет собой веб-приложение для управления кадровыми процессами. Приложение разработано с использованием современного стека технологий и модульной архитектуры, что обеспечивает удобство разработки, расширяемость и высокую производительность.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Технологии проекта
 
-## React Compiler
+### React
+Используется для построения интерфейса на основе компонентов. Обеспечивает динамическое обновление UI без перезагрузки страницы.
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+### TypeScript
+Добавляет статическую типизацию в JavaScript, упрощает контроль за структурой данных и снижает количество ошибок во время разработки.
 
-## Expanding the ESLint configuration
+### Vite
+Инструмент сборки, обеспечивающий быстрый старт проекта, моментальные обновления при изменении файлов и оптимизированную сборку.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+### SCSS
+Препроцессор CSS, расширяющий стандартные возможности языка: переменные, вложенные стили, миксины и другие инструменты для удобной и гибкой стилизации.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+### CSS
+Базовый язык оформления внешнего вида элементов. SCSS компилируется в обычный CSS, который применяет итоговые стили к интерфейсу.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+### Redux Toolkit
+Библиотека для управления состоянием приложения. Централизует хранение данных, упрощает передачу информации между компонентами и делает логику работы предсказуемой.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### Архитектура FSD (Feature-Sliced Design)
+Современный подход к структурированию frontend-приложений. Разделяет проект на уровни — app, pages, widgets, features, entities, shared — облегчая поддержку, масштабирование и доработку.
+
+## Структура проекта
+
+```
+src/
+  app/            — инициализация приложения, провайдеры, глобальные настройки
+  pages/          — страницы (вакансии, профиль и т.д.)
+  widgets/        — крупные блоки интерфейса (списки, секции)
+  features/       — функциональные модули (формы, фильтры)
+  entities/       — сущности (User, Vacancy и другие)
+  shared/         — переиспользуемые элементы, helpers,
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## Установка и запуск
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### 1. Клонирование репозитория
+```bash
+git clone https://github.com/your-username/project-name.git
 ```
+
+### 2. Установка зависимостей
+```bash
+npm install
+```
+
+### 3. Запуск приложения в режиме разработки
+```bash
+npm run dev
+```
+
+### 4. Сборка проекта для продакшена
+```bash
+npm run build
+```
+
+### 5. Просмотр собранной версии
+```bash
+npm run preview
+```
+
+## Функционал приложения
+
+- Просмотр списка вакансий  
+- Детальная страница каждой вакансии  
+- Форма создания вакансии  
+- Просмотр наставников и подопечных  
+- Единый дизайн в стиле проекта
+- Оптимизированная структура и логика приложения
+
+## Требования к окружению
+
+- Node.js — v18+  
+- npm — v9+
+
+Проект предназначен для учебных целей.
