@@ -1,4 +1,5 @@
 import { createUser } from "../model/createUser";
+import type { UserType } from "../model/types";
 
 export const principalUserMock = createUser({
 	id: 1,
@@ -175,3 +176,114 @@ export const mentorsMock = [
 	}),
 ];
 
+export const wardsMock = [
+		createUser({
+		id: 11,
+		name: "Максим",
+		secondName: "Олегович",
+		surname: "Поляков",
+		password: "traineeMax1!",
+		position: "Младший аналитик",
+		text: "Проходит адаптацию в отделе аналитики, выполняет базовые задачи по отчётам.",
+		role: "кандидат"
+	}),
+
+	createUser({
+		id: 2,
+		name: "Елизавета",
+		secondName: "Сергеевна",
+		surname: "Горюнова",
+		password: "traineeLiza22!",
+		position: "Помощник маркетолога",
+		text: "Изучает инструменты продвижения и помогает в создании рекламных материалов.",
+		role: "кандидат"
+	}),
+
+	createUser({
+		id: 3,
+		name: "Игорь",
+		secondName: "Владимирович",
+		surname: "Семёнов",
+		password: "igorTrainee33!",
+		position: "Junior разработчик",
+		text: "Работает над небольшими задачами в команде разработки, проходит онбординг.",
+		role: "кандидат"
+	}),
+
+	createUser({
+		id: 4,
+		name: "Анастасия",
+		secondName: "Игоревна",
+		surname: "Решетникова",
+		password: "nastyaR44!",
+		position: "Офис-менеджер стажёр",
+		text: "Участвует в организации внутренних процессов и документации.",
+		role: "кандидат"
+	}),
+
+	createUser({
+		id: 5,
+		name: "Кирилл",
+		secondName: "Дмитриевич",
+		surname: "Лосев",
+		password: "klosev55!",
+		position: "Ассистент HR",
+		text: "Помогает в обработке резюме и координации собеседований.",
+		role: "кандидат"
+	}),
+
+	createUser({
+		id: 6,
+		name: "Валерия",
+		secondName: "Павловна",
+		surname: "Коваль",
+		password: "valeria66!",
+		position: "Стажёр отдела продаж",
+		text: "Изучает CRM и участвует в обработке входящих заявок.",
+		role: "кандидат"
+	}),
+
+	createUser({
+		id: 7,
+		name: "Георгий",
+		secondName: "Алексеевич",
+		surname: "Троянов",
+		password: "georgeT77!",
+		position: "Техподдержка стажёр",
+		text: "Решает простые технические вопросы сотрудников.",
+		role: "кандидат"
+	}),
+
+	createUser({
+		id: 8,
+		name: "Марина",
+		secondName: "Ильинична",
+		surname: "Шубина",
+		password: "marina88!",
+		position: "Junior бухгалтер",
+		text: "Помогает в обработке первичной бухгалтерской документации.",
+		role: "кандидат"
+	}),
+
+	createUser({
+		id: 9,
+		name: "Олег",
+		secondName: "Романович",
+		surname: "Гринёв",
+		password: "oleg99!",
+		position: "Тестировщик стажёр",
+		text: "Проходит обучение по тестированию и выполняет простые проверки.",
+		role: "кандидат"
+	}),
+
+	createUser({
+		id: 10,
+		name: "Дарья",
+		secondName: "Андреевна",
+		surname: "Федорова",
+		password: "daria110!",
+		position: "Менеджер по работе с клиентами (стажёр)",
+		text: "Учится работать с обращениями клиентов, отвечает на простые вопросы.",
+		role: "кандидат"
+	})
+];

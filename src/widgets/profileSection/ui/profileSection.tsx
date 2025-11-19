@@ -12,16 +12,17 @@ interface ProfileSectionPropsType {
 	surname: string;
 	secondName: string;
 	text: string;
+	position: string;
 	role: RoleType
 }
 
-export const ProfileSection = ({ isPrincipalUser, name, surname, secondName, text, role, ...props }: ProfileSectionPropsType) => {
+export const ProfileSection = ({ isPrincipalUser, name, surname, secondName, position, text, role, ...props }: ProfileSectionPropsType) => {
 	const dispatch = useDispatch();
 
 	const [nameValue, setNameValue] = useState(name);
 	const [secondNameValue, setSecondNameValue] = useState(secondName);
 	const [surnameValue, setSurnameValue] = useState(surname);
-	const [positionValue, setPositionValue] = useState(text);
+	const [positionValue, setPositionValue] = useState(position);
 	const [textValue, setTextValue] = useState(text);
 
 	const textareaText = role === "кандидат" ? "Резюме" : "Описание";
@@ -81,7 +82,7 @@ export const ProfileSection = ({ isPrincipalUser, name, surname, secondName, tex
 						required
 						disabled={!isPrincipalUser}
 					></textarea>
-					<input type="submit" value="Применить" className={c.submit}></input>
+					{isPrincipalUser && <input type="submit" value="Применить" className={c.submit}></input>}
 				</form>
 			</div>
 		</section>

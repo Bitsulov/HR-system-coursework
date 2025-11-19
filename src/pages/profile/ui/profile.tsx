@@ -20,6 +20,7 @@ export const Profile = () => {
 				name={user.name}
 				surname={user.surname}
 				secondName={user.secondName}
+				position={user.position}
 				text={user.text}
 				role={user.role}
 			/>
